@@ -1,6 +1,6 @@
 backoff==2.2.1
-internetarchive==3.6.0
-jsonpickle==3.0.2
-jsonschema==4.21.1
-requests[security]==2.31.0
-simplejson==3.19.2
+internetarchive==5.8.0
+jsonpickle==4.1.1
+jsonschema==4.26.0
+requests[security]==2.33.0
+simplejson==3.20.2
